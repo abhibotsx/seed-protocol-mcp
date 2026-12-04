@@ -1,6 +1,6 @@
 # Security
 
-**Report a vulnerability privately:** [GitHub → Security → Report a vulnerability](https://github.com/AbhiWisdom/seed-protocol-mcp/security/advisories/new). We aim to reply within 3 days.
+**Report a vulnerability privately:** [GitHub → Security → Report a vulnerability](https://github.com/abhibotsx/seed-protocol-mcp/security/advisories/new). We aim to reply within 3 days.
 
 In scope: this connector (`seed-protocol-mcp`), seed.abhibots.com and its API. Please do not access other people's data and do not run load or denial-of-service tests.
 
