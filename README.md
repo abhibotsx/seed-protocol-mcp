@@ -21,6 +21,8 @@ Every AI forgets you when the session ends. Your preferences, your stack, the mi
 
 **SEED fixes this.** Your AI gets one persistent soul: it loads who you are at the start of each conversation, learns from corrections, writes a daily log, and builds a knowledge base — the same soul in every MCP client you use.
 
+> **Which one do I need?** This package is the full connector: Cursor, Windsurf, VS Code, Claude Desktop, local-only/offline mode, hybrid sync and history import. Using **Claude Code or Gemini CLI** and want a one-command install with browser sign-in (no API key)? Use **[seed-plugin](https://github.com/abhibotsx/seed-plugin)** instead. Both connect to the same soul.
+
 ## Quick start
 
 1. Sign in at **[seed.abhibots.com/login](https://seed.abhibots.com/login)**, create your soul and copy your API key from the dashboard.
@@ -163,4 +165,4 @@ Requires Node.js 18+. No native build — the local brain uses [sql.js](https://
 
 ## License
 
-MIT
+[MIT](LICENSE). SEED Protocol™ and the SEED name and logo are trademarks of Abhiraj Singh; the license does not grant rights to use them.
