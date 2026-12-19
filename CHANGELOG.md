@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.12.0 — 2026-12-19
+
+- **Specialist agents.** `agent_for_task` gets a fitting specialist for a focused job (security review, video edit, SQL tuning…) or creates one with a name and role; `agent_log` records what it did and learned (lessons also become core memories); `agents` lists them. They show on the dashboard's Agents tab and grow as they work.
+- **Your own AI writes the journal.** `journal_pending` hands over the next finished day with instructions and that day's chats; `journal_write` saves the page, summary, lasting memories and project lines (a new project gets a `name`).
+- **`remember` can replace an older fact** (`replaces`: the old memory's id). The old one is set aside with the date, never deleted. Cloud soul.
+- The server instructions now ask the AI to keep project cards current and to use a specialist for focused work.
+- Same names and shapes as the remote MCP at seed.abhibots.com/mcp.
+
 ## 2.11.0 — 2026-10-30
 
 - **`import claude-code` proposes your projects.** It finds the git repos your sessions worked in — the folder a session ran in, and the files it read or edited in the last `--days` (many people run Claude Code from one home folder and work across repos) — and shows them in the preview with their repo and a stack guess (package.json, requirements.txt, pyproject.toml, go.mod, Cargo.toml). After your yes, each becomes a card on the Projects tab (active if a session touched it in the last 30 days, else paused). Existing cards are never overwritten; a repo touched only once or twice is left out. A remote URL loses any `user:token@` part before it is shown or sent.

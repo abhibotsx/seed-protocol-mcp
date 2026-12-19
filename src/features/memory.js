@@ -22,11 +22,12 @@ export function registerMemoryTools(server, api) {
         content: z.string().min(1).max(5000).describe("What to remember, as a standalone sentence (up to 5,000 characters)"),
         category: z.string().min(1).max(40).default("general").describe("general, preference, fact, project, person, emotion, skill"),
         importance: z.number().min(0).max(1).default(0.5).describe("0 (trivial) to 1 (critical)"),
+        replaces: z.string().max(64).optional().describe("If this updates an older memory you found with recall (moved city, changed job, new price), its id — the old one is set aside with today's date, never deleted (cloud soul)"),
       },
       annotations: WRITE,
     },
-    safe(async ({ content, category, importance }) =>
-      ok(await api.post("/remember", { content: scrub(content), category, importance }), "Memory saved."),
+    safe(async ({ content, category, importance, replaces }) =>
+      ok(await api.post("/remember", { content: scrub(content), category, importance, ...(replaces && api.remote ? { replaces } : {}) }), "Memory saved."),
     ),
   );
 
