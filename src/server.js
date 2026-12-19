@@ -19,6 +19,7 @@ import { registerWorkspaceTools } from "./features/workspace.js";
 import { registerProjectTools } from "./features/projects.js";
 import { registerAgentTools } from "./features/agents.js";
 import { registerJournalAITools } from "./features/journal-ai.js";
+import { registerSocialTools } from "./features/social.js";
 import { soulPath } from "./local/store.js";
 import { createModeApi } from "./modeApi.js";
 
@@ -31,6 +32,7 @@ const INSTRUCTIONS = [
   "the ws_* tools to keep the user's workspace organised (make folders freely, archive — never delete),",
   "project_update when the user works on something they are building (start its card, keep its 'now' line current),",
   "agent_for_task before a focused piece of work (then agent_log what it did and learned),",
+  "social for the user's channels — learn a new one from its own posts (social_learned), then social_draft and publish from their browser (social_posted),",
   "and daily_log at the end of any meaningful session. A SEED bug or wish? With the user's OK, send_report.",
 ].join(" ");
 
@@ -47,6 +49,7 @@ export function createServer(api) {
   registerProjectTools(server, api);
   registerAgentTools(server, api);
   registerJournalAITools(server, api);
+  registerSocialTools(server, api);
   registerReportTools(server, api);
   registerBootstrapPrompt(server);
   // the client's own name ("Claude Code", "Cursor"…) → X-Seed-Client and the daily log's source
