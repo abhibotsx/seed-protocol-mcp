@@ -116,6 +116,15 @@ How to read this honestly:
 - With the same small model doing every step (SEED's own night notes included), SEED scores 72.3 (one search) and 74.0 (search + history).
 - Other systems' numbers are their own published ones, not re-run by us. Vendors dispute each other's numbers.
 
+**With a newer answer model (December 2026).** The same SEED run, answered and graded by `gpt-6.1-sol`, all 1,540 questions:
+
+| System | LoCoMo score | Tokens per question |
+|---|---|---|
+| Zep, one search (gpt-5.4 answering + grading, published) | 86.5 | 2,680 |
+| **SEED, one search (gpt-6.1-sol)** | **83.6** | **1,875** |
+
+By type: single-hop 88.1 · multi-hop 81.9 · time 80.1 · open-domain 61.5. Search p50 1.6 s. Zep used a different model, so read the gap as approximate. SEED's free built-in search model is still being tested on this setup.
+
 Full table and sources: [seed.abhibots.com/#benchmark](https://seed.abhibots.com/#benchmark).
 
 ## Privacy
